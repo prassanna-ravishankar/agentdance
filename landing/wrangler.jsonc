@@ -1,7 +1,8 @@
 // agentdance.ai: static assets only, no Worker code. ClusterKit owns DNS and
 // the route, so none here. Every unknown path serves index.html.
-// Deploy by hand from a clean checkout of main, with CLOUDFLARE_API_TOKEN and
-// CLOUDFLARE_ACCOUNT_ID set for this command only:
+// Deploy by hand from a clean checkout of main. Run it once with --dry-run to
+// download Wrangler, then with CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID
+// set for this command only:
 //   npx wrangler@4.177.0 deploy --config landing/wrangler.jsonc
 // Roll back: npx wrangler@4.177.0 rollback --config landing/wrangler.jsonc
 {
